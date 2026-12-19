@@ -1,0 +1,89 @@
+:root {
+  font-family: 'Poppins', sans-serif;
+  color: #2e1508;
+  background: #ffffff;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  --color-white: #ffffff;
+  --color-cream: #f6f0e8;
+  --color-cream-deep: #ede3d5;
+  --color-brown: #6b4938;
+  --color-brown-dark: #2e1508;
+  --color-brown-mid: #603f2f;
+  --color-brown-hover: #46291a;
+  --color-border: #e7e2da;
+  --font-display: 'Playfair', Georgia, serif;
+  --font-body: 'Poppins', Arial, sans-serif;
+  --page-width: 1152px;
+  --page-gutter: 24px;
+  --section-space: 48px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 92px;
+}
+
+body {
+  min-width: 320px;
+  margin: 0;
+  font-family: var(--font-body);
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+button,
+a {
+  font: inherit;
+}
+
+a {
+  color: inherit;
+}
+
+button:focus-visible,
+a:focus-visible {
+  outline: 2px solid var(--color-brown);
+  outline-offset: 4px;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+h1,
+h2,
+h3,
+h4,
+p {
+  margin: 0;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-display);
+  font-weight: 500;
+}
+
+::selection {
+  color: var(--color-brown-dark);
+  background: var(--color-cream-deep);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}
